@@ -1,0 +1,41 @@
+● cc-m03.service - FloristHub Flask App (Gunicorn)
+     Loaded: loaded (/etc/systemd/system/cc-m03.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-18 06:22:11 WIB; 5min ago
+   Main PID: 23444 (gunicorn)
+      Tasks: 4 (limit: 2315)
+     Memory: 45.9M (peak: 46.4M)
+        CPU: 666ms
+     CGroup: /system.slice/cc-m03.service
+             ├─23444 /srv/cc-m03/.venv/bin/python3 /srv/cc-m03/.venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+             ├─23448 /srv/cc-m03/.venv/bin/python3 /srv/cc-m03/.venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+             └─23449 /srv/cc-m03/.venv/bin/python3 /srv/cc-m03/.venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 app:app
+
+Dec 18 06:22:11 cc-m03-25832074009 systemd[1]: Started cc-m03.service - FloristHub Flask App (Gunicorn).
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23444]: [2026-12-18 06:22:11 +0700] [23444] [INFO] Starting gunicorn 27.0.1
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23444]: [2026-12-18 06:22:11 +0700] [23444] [INFO] Listening at: http://127.0.0.1:8000 (23444)
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23444]: [2026-12-18 06:22:11 +0700] [23444] [INFO] Using worker: sync
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23448]: [2026-12-18 06:22:11 +0700] [23448] [INFO] Booting worker with pid: 23448
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23449]: [2026-12-18 06:22:11 +0700] [23449] [INFO] Booting worker with pid: 23449
+Dec 18 06:22:11 cc-m03-25832074009 gunicorn[23444]: [2026-12-18 06:22:11 +0700] [23444] [INFO] Control socket listening at /home/cloudstudent/.gunicorn/gunicorn.ctl
+
+● caddy.service - Caddy
+     Loaded: loaded (/usr/lib/systemd/system/caddy.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-18 06:26:27 WIB; 1min 25s ago
+       Docs: https://caddyserver.com/docs/
+   Main PID: 23682 (caddy)
+      Tasks: 8 (limit: 2315)
+     Memory: 9.6M (peak: 10.1M)
+        CPU: 118ms
+     CGroup: /system.slice/caddy.service
+             └─23682 /usr/bin/caddy run --environ --config /etc/caddy/Caddyfile
+
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"warn","ts":1797549987.3650565,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv0","http_port":80}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"warn","ts":1797549987.3652976,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"warn","ts":1797549987.36531,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.3653147,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.3653045,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0xd7e51a64f00"}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.3670747,"msg":"autosaved config (load with --resume flag)","file":"/var/lib/caddy/.config/caddy/autosave.json"}
+Dec 18 06:26:27 cc-m03-25832074009 systemd[1]: Started caddy.service - Caddy.
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.369235,"msg":"serving initial configuration"}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.386372,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/var/lib/caddy/.local/share/caddy"}
+Dec 18 06:26:27 cc-m03-25832074009 caddy[23682]: {"level":"info","ts":1797549987.4059908,"logger":"tls","msg":"finished cleaning storage units"}

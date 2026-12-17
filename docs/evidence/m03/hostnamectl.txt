@@ -1,0 +1,14 @@
+ Static hostname: cc-m03-25832074009
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: 79d40663296d4a1489d01322ff619bea
+         Boot ID: 43dda598ca854e58852152fa8b4fc629
+  Virtualization: kvm
+Operating System: Ubuntu 24.04.5 LTS
+          Kernel: Linux 6.8.0-147-generic
+    Architecture: x86-64
+ Hardware Vendor: QEMU
+  Hardware Model: Standard PC _i440FX + PIIX, 1996_
+Firmware Version: rel-1.16.2-0-gea1b7a073390-prebuilt.qemu.org
+   Firmware Date: Tue 2014-04-01
+    Firmware Age: 12y 8month 2w 3d

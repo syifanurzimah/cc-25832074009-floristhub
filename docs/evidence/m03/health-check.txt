@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Content-Length: 91
+Content-Type: application/json
+Date: Thu, 17 Dec 2026 23:27:52 GMT
+Server: gunicorn
+Via: 1.1 Caddy
+
+{"hostname":"cc-m03-25832074009","nim":"25832074009","project":"FloristHub","status":"ok"}

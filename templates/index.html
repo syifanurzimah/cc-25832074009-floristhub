@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ project }} - Cloud Computing</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="card">
+    <h1>🌸 {{ project }}</h1>
+    <p class="subtitle">First VPS Deployment — Cloud Computing (PTI 2802)</p>
+    <div class="info">
+      <p><strong>Nama:</strong> {{ author }}</p>
+      <p><strong>NIM:</strong> {{ nim }}</p>
+      <p><strong>Hostname Server:</strong> {{ hostname }}</p>
+      <p><strong>Waktu Server:</strong> {{ timestamp }}</p>
+    </div>
+    <p class="badge">Status: Running via Gunicorn + systemd + Caddy</p>
+  </div>
+</body>
+</html>
